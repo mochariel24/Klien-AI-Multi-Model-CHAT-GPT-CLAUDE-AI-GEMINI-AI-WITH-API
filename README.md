@@ -1,4 +1,4 @@
-# Ruang AI — Klien AI Multi-Model
+# Ruang AI — Klien AI Multi-Model USING API
 
 Aplikasi React Native dengan Expo dan TypeScript untuk memakai API OpenAI, Anthropic Claude, dan Google Gemini dengan kunci milik pengguna (BYOK). Riwayat percakapan disimpan secara lokal memakai SQLite.
 
